@@ -11,8 +11,8 @@ Class 3: Screwdriver
 ## Discusstion & Reflection
 
 1. **Model Performance & Iteration:**
-   *
-   *
+   * The first model was very accurate when it came to recognizing the specific items I had used photos of for training. 
+   * The steps I took to iterate and improve the performance of the model included taking more pictures and mixing in different      items so it could recognize what was and wasn't a screwdriver or a electric pencil sharpener. I also added in images of a       pencil and pencil shavings within the pencil sharpener so it would still recognize the model would recognize the slight         difference in its appearnce.
    *
 2. **Challengers & Observations:**
    *
